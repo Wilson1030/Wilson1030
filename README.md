@@ -1,11 +1,20 @@
-### Ethereal
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Ethereal — AI × Finance &amp; Agent Systems" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-Working at the intersection of **Data Science, AI × Finance, and Agent Systems**.
+<br />
 
-Focused on making stochastic models dependable in practice—through deterministic verification gates, zero-trust execution boundaries, and point-in-time statistical validation.
+Working at the intersection of **data science, AI × finance, and agent systems**.
 
-#### Selected Work
+#### Focus
 
-- **[RigLock](https://github.com/Wilson1030/RigLock)** — Local-first multi-model orchestration, anti-self-approval, and static guardrails for coding agents.
-- **[TapeLock](https://github.com/Wilson1030/TapeLock)** — Zero-trust A-share market-physics engine, point-in-time data lake, and quantitative validation arena.
-- **[BiteLock](https://github.com/Wilson1030/BiteLock)** — Local Rust pre-commit and worktree verification gate with cryptographic diff receipts.
+- **Agent Infrastructure** — Multi-model orchestration, cold-start independent verification, and deterministic static guardrails that keep coding agents verifiable without wasting tokens.
+- **AI × Finance** — Exchange-accurate market-physics simulation, point-in-time data lakes, and statistical anti-overfitting validation pipelines.
+
+#### Principles
+
+- **Determinism over prose** — Enforce invariants with code, types, and cryptographic receipts rather than prompt reminders.
+- **Zero-trust boundaries** — An agent should never approve its own work; a strategy should never see its own test set.
+- **Local-first** — Reproducible, inspectable tooling that runs on your own machine with no hidden state.
