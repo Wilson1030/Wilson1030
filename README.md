@@ -1,6 +1,6 @@
 ### Ethereal
 
-Working at the intersection of **data science, AI × finance, and agent systems**.
+Working at the intersection of **Data Science, AI × Finance, and Agent Systems**.
 
 Focused on making stochastic models dependable in practice—through deterministic verification gates, zero-trust execution boundaries, and point-in-time statistical validation.
 
