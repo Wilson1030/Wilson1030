@@ -1,17 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Ethereal — AI × Finance &amp; Agent Systems" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Ethereal — AI × Finance &amp; Agent Architecture" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br />
 
-Working at the intersection of **data science, AI × finance, and agent systems**.
+Working at the intersection of **data science, AI × finance, and agent architecture**.
 
 #### Focus
 
-- **Agent Infrastructure** — Multi-model orchestration, cold-start independent verification, and deterministic static guardrails that keep coding agents verifiable without wasting tokens.
 - **AI × Finance** — Exchange-accurate market-physics simulation, point-in-time data lakes, and statistical anti-overfitting validation pipelines.
+- **Agent Architecture** — Multi-model orchestration, cold-start independent verification, and deterministic static guardrails that keep coding agents dependable without wasting tokens.
 
 #### Principles
 
