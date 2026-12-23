@@ -4,8 +4,6 @@
 
 Building software at the intersection of **data science, AI × finance, and agent architecture**.
 
-I care about turning probabilistic models into systems you can actually rely on—simple interfaces, verifiable behavior, and tools that stay fast and inspectable on your own machine.
-
 ---
 
 #### Interests
