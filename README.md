@@ -2,7 +2,7 @@
 
 ### Ethereal
 
-Building software at the intersection of **data science, AI × finance, and agent architecture**.
+Building software at the intersection of **Data Science, AI × Finance, and Agent Architecture**.
 
 ---
 
