@@ -2,7 +2,6 @@
 
 Working at the intersection of **data science, AI × finance, and agent systems**.
 
-Most of my work centers on one problem: making stochastic models dependable in practice—through deterministic verification gates, zero-trust execution boundaries, and point-in-time statistical validation.
 
 #### Projects
 
